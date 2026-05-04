@@ -39,7 +39,6 @@ export default function Navbar() {
     { to: "/san-pham", label: "Sản phẩm" },
     { to: "/quy-trinh", label: "Quy trình" },
     { to: "/du-an", label: "Dự án" },
-    // { to: "/phong-cach", label: "Phong cách" },
     { to: "/chinh-sach", label: "Chính sách" },
     { to: "/ve-chung-toi", label: "Về chúng tôi" },
     { to: "/lien-he", label: "Liên hệ" },
